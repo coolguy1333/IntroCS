@@ -1,0 +1,15 @@
+{
+  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
+  "bootstrap-sha": "d28f6817e86fe643f19c9d395b1ace471e32c5ec",
+  "include-component-in-tag": false,
+  "include-v-in-tag": true,
+  "initial-version": "1.0.0",
+  "packages": {
+    ".": {
+      "release-type": "simple",
+      "package-name": "IntroCS",
+      "version-file": "VERSION",
+      "changelog-path": "CHANGELOG.md"
+    }
+  }
+}
